@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Hardhat compilation artifacts and cache
+artifacts/
+cache/
+
+# Coverage reports
+coverage/
+coverage.json
+
+# Typechain files
+typechain/
+typechain-types/
+
+# OpenZeppelin files
+.openzeppelin/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
